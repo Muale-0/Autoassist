@@ -100,7 +100,7 @@ docs/                diagrama da arquitetura e capturas de tela
 
 ## Contexto acadêmico
 
-Projeto do Checkpoint 6 da FIAP (Desenvolvimento de Sistemas, turma 1TDSPH).
+Projeto individual do Checkpoint 6 da FIAP (Desenvolvimento de Sistemas, turma 1TDSPH).
 
 | Requisito | Implementação |
 |---|---|
@@ -113,13 +113,8 @@ Projeto do Checkpoint 6 da FIAP (Desenvolvimento de Sistemas, turma 1TDSPH).
 | Registro do fluxo | `RegistroFluxo`, com as linhas `[INPUT] [ORCHESTRATOR] [ROUTING] [TOOL] [REVIEW] [FINAL] [ERRO]` |
 | Tratamento de erro | imagem corrompida, imagem que não é painel, CSV inválido, áudio vazio, falha ou ausência da API (modo offline), pedido fora do escopo, nenhuma entrada |
 
-## Equipe
+## Autor
 
-| Integrante | RM |
-| --- | --- |
-| Murilo Martins de Campos | RM572674 |
-| Arthur Palacio Alves | RM573441 |
-| Giovanni Lopez Zavam | RM571403 |
-| Thiago Andrade Silva Piedade | RM569741 |
+**Murilo Martins de Campos** · [GitHub](https://github.com/Muale-0) · [LinkedIn](https://www.linkedin.com/in/murilo-martins-de-campos-573727410/) · [Portfólio](https://muale-0.github.io)
 
 > Protótipo acadêmico. Não substitui a avaliação de um mecânico.
