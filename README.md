@@ -2,6 +2,10 @@
 
 **Assistente automotivo multimodal com vários agentes de IA.** O usuário descreve o problema do carro e pode enviar uma foto do painel, um áudio e a telemetria OBD-II em CSV. Um agente orquestrador decide quais especialistas acionar, eles trocam informações por um contexto compartilhado, e o sistema entrega **uma única resposta** com nível de urgência, causas prováveis e próximos passos.
 
+🔗 **[Testar a aplicação](https://autoassist-ia.streamlit.app/)** (funciona sem chave de API, no modo offline; para usar visão e áudio, cole sua chave do Gemini na barra lateral)
+
+> ⏳ O app está hospedado no plano gratuito do Streamlit e "dorme" quando fica sem uso. Se aparecer a tela de ativação, clique no botão para acordá-lo e aguarde cerca de 1 minuto.
+
 ![CI](https://github.com/Muale-0/Autoassist/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
